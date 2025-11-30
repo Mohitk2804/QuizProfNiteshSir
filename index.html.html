@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tableau & BI — Session 1 MCQs (30) — 15 min Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{font-family: Arial, Helvetica, sans-serif; margin:20px; background:#f7f9fc; color:#111;}
+    .container{max-width:900px;margin:0 auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+    h1{margin-top:0}
+    .meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    .timer{font-weight:700;color:#b21; font-size:1.1rem;}
+    .question{margin:16px 0;padding:12px;border-radius:6px;background:#fbfdff;border:1px solid #eef3ff}
+    .options label{display:block;margin:6px 0;padding:8px;border-radius:6px;cursor:pointer;border:1px solid transparent}
+    .options input{margin-right:8px}
+    .btns{margin-top:18px}
+    button{padding:10px 14px;border-radius:6px;border:0;background:#2b7cff;color:white;font-weight:600;cursor:pointer}
+    button.secondary{background:#666}
+    .result{margin-top:18px;padding:14px;border-radius:6px;background:#f1f7ee;border:1px solid #d5eacb}
+    .answer{background:#fff7e6;border-left:4px solid #ffb84d;padding:8px;margin-top:8px}
+    .correct{color:green;font-weight:700}
+    .wrong{color:red;font-weight:700}
+    .small{font-size:0.9rem;color:#444}
+    footer{margin-top:18px;font-size:0.9rem;color:#666}
+    .qa-correct{background:#e6fff2;border-left:4px solid #2db67a;padding:8px;margin-top:8px}
+    .qa-wrong{background:#fff0f0;border-left:4px solid #e05252;padding:8px;margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Tableau & BI — Session 1 Quiz</h1>
+    <div class="meta">
+      <div class="small">30 MCQs — Single correct choice each</div>
+      <div class="timer" id="timer">15:00</div>
+    </div>
+    <p class="small">Instructions: You have 15 minutes. Select one option per question. When time is up the quiz will auto-submit. After submission you'll see correct answers and explanations.</p>
+    <form id="quizForm">
+<div class="question"><strong>1. What does BI stand for in analytics context?</strong>
+<div class="options">
+<label for="q1_opt0"><input id="q1_opt0" type="radio" name="q1" value="0"> Business Information</label>
+<label for="q1_opt1"><input id="q1_opt1" type="radio" name="q1" value="1"> Business Intelligence</label>
+<label for="q1_opt2"><input id="q1_opt2" type="radio" name="q1" value="2"> Binary Index</label>
+<label for="q1_opt3"><input id="q1_opt3" type="radio" name="q1" value="3"> Basic Integration</label>
+</div></div>
+<div class="question"><strong>2. Which of the following is NOT typically part of the BI cycle?</strong>
+<div class="options">
+<label for="q2_opt0"><input id="q2_opt0" type="radio" name="q2" value="0"> Data Collection</label>
+<label for="q2_opt1"><input id="q2_opt1" type="radio" name="q2" value="1"> Data Cleaning</label>
+<label for="q2_opt2"><input id="q2_opt2" type="radio" name="q2" value="2"> Hardware Manufacturing</label>
+<label for="q2_opt3"><input id="q2_opt3" type="radio" name="q2" value="3"> Visualization</label>
+</div></div>
+<div class="question"><strong>3. Which statement best distinguishes BI from traditional reporting?</strong>
+<div class="options">
+<label for="q3_opt0"><input id="q3_opt0" type="radio" name="q3" value="0"> BI is static; reporting is interactive</label>
+<label for="q3_opt1"><input id="q3_opt1" type="radio" name="q3" value="1"> BI uses predictive analytics and interactivity; traditional reporting is static</label>
+<label for="q3_opt2"><input id="q3_opt2" type="radio" name="q3" value="2"> Both are identical</label>
+<label for="q3_opt3"><input id="q3_opt3" type="radio" name="q3" value="3"> Reporting uses AI while BI does not</label>
+</div></div>
+<div class="question"><strong>4. Which tool is known for being part of the Microsoft ecosystem and tightly integrated with Excel?</strong>
+<div class="options">
+<label for="q4_opt0"><input id="q4_opt0" type="radio" name="q4" value="0"> Tableau</label>
+<label for="q4_opt1"><input id="q4_opt1" type="radio" name="q4" value="1"> Power BI</label>
+<label for="q4_opt2"><input id="q4_opt2" type="radio" name="q4" value="2"> Qlik Sense</label>
+<label for="q4_opt3"><input id="q4_opt3" type="radio" name="q4" value="3"> Looker</label>
+</div></div>
+<div class="question"><strong>5. Which Tableau product is free but publishes visualizations publicly?</strong>
+<div class="options">
+<label for="q5_opt0"><input id="q5_opt0" type="radio" name="q5" value="0"> Tableau Desktop</label>
+<label for="q5_opt1"><input id="q5_opt1" type="radio" name="q5" value="1"> Tableau Server</label>
+<label for="q5_opt2"><input id="q5_opt2" type="radio" name="q5" value="2"> Tableau Public</label>
+<label for="q5_opt3"><input id="q5_opt3" type="radio" name="q5" value="3"> Tableau Prep</label>
+</div></div>
+<div class="question"><strong>6. Which Tableau component converts user interactions into visual queries?</strong>
+<div class="options">
+<label for="q6_opt0"><input id="q6_opt0" type="radio" name="q6" value="0"> Repository</label>
+<label for="q6_opt1"><input id="q6_opt1" type="radio" name="q6" value="1"> VizQL Server</label>
+<label for="q6_opt2"><input id="q6_opt2" type="radio" name="q6" value="2"> Data Engine</label>
+<label for="q6_opt3"><input id="q6_opt3" type="radio" name="q6" value="3"> Application Server</label>
+</div></div>
+<div class="question"><strong>7. The Tableau file type that packages workbook and data together is:</strong>
+<div class="options">
+<label for="q7_opt0"><input id="q7_opt0" type="radio" name="q7" value="0"> .twb</label>
+<label for="q7_opt1"><input id="q7_opt1" type="radio" name="q7" value="1"> .tds</label>
+<label for="q7_opt2"><input id="q7_opt2" type="radio" name="q7" value="2"> .twbx</label>
+<label for="q7_opt3"><input id="q7_opt3" type="radio" name="q7" value="3"> .hyper</label>
+</div></div>
+<div class="question"><strong>8. Which file format is Tableau's in-memory extract format?</strong>
+<div class="options">
+<label for="q8_opt0"><input id="q8_opt0" type="radio" name="q8" value="0"> .tds</label>
+<label for="q8_opt1"><input id="q8_opt1" type="radio" name="q8" value="1"> .twb</label>
+<label for="q8_opt2"><input id="q8_opt2" type="radio" name="q8" value="2"> .twbx</label>
+<label for="q8_opt3"><input id="q8_opt3" type="radio" name="q8" value="3"> .hyper</label>
+</div></div>
+<div class="question"><strong>9. In Tableau, which pane differentiates dimensions from measures?</strong>
+<div class="options">
+<label for="q9_opt0"><input id="q9_opt0" type="radio" name="q9" value="0"> Data Pane</label>
+<label for="q9_opt1"><input id="q9_opt1" type="radio" name="q9" value="1"> Marks Card</label>
+<label for="q9_opt2"><input id="q9_opt2" type="radio" name="q9" value="2"> Analytics Pane</label>
+<label for="q9_opt3"><input id="q9_opt3" type="radio" name="q9" value="3"> Status Bar</label>
+</div></div>
+<div class="question"><strong>10. What is the primary role of the Tableau Repository?</strong>
+<div class="options">
+<label for="q10_opt0"><input id="q10_opt0" type="radio" name="q10" value="0"> Store visual images</label>
+<label for="q10_opt1"><input id="q10_opt1" type="radio" name="q10" value="1"> Store metadata like users and schedules</label>
+<label for="q10_opt2"><input id="q10_opt2" type="radio" name="q10" value="2"> Perform in-memory calculations</label>
+<label for="q10_opt3"><input id="q10_opt3" type="radio" name="q10" value="3"> Render visualizations</label>
+</div></div>
+<div class="question"><strong>11. Which Tableau product is used by organizations to host dashboards internally?</strong>
+<div class="options">
+<label for="q11_opt0"><input id="q11_opt0" type="radio" name="q11" value="0"> Tableau Desktop</label>
+<label for="q11_opt1"><input id="q11_opt1" type="radio" name="q11" value="1"> Tableau Server</label>
+<label for="q11_opt2"><input id="q11_opt2" type="radio" name="q11" value="2"> Tableau Public</label>
+<label for="q11_opt3"><input id="q11_opt3" type="radio" name="q11" value="3"> Tableau Reader</label>
+</div></div>
+<div class="question"><strong>12. What does 'Extract' in Tableau refer to?</strong>
+<div class="options">
+<label for="q12_opt0"><input id="q12_opt0" type="radio" name="q12" value="0"> A chart type</label>
+<label for="q12_opt1"><input id="q12_opt1" type="radio" name="q12" value="1"> A saved subset of the data stored locally (.hyper)</label>
+<label for="q12_opt2"><input id="q12_opt2" type="radio" name="q12" value="2"> A user role</label>
+<label for="q12_opt3"><input id="q12_opt3" type="radio" name="q12" value="3"> A dashboard layout</label>
+</div></div>
+<div class="question"><strong>13. Which of the following is a vector of Tableau's strengths?</strong>
+<div class="options">
+<label for="q13_opt0"><input id="q13_opt0" type="radio" name="q13" value="0"> Requires heavy coding for visuals</label>
+<label for="q13_opt1"><input id="q13_opt1" type="radio" name="q13" value="1"> Best-quality visualizations and fast interactivity</label>
+<label for="q13_opt2"><input id="q13_opt2" type="radio" name="q13" value="2"> Only works with Excel</label>
+<label for="q13_opt3"><input id="q13_opt3" type="radio" name="q13" value="3"> No community support</label>
+</div></div>
+<div class="question"><strong>14. In Tableau, which shelf is commonly used to create rows and columns for charts?</strong>
+<div class="options">
+<label for="q14_opt0"><input id="q14_opt0" type="radio" name="q14" value="0"> Filters and Pages</label>
+<label for="q14_opt1"><input id="q14_opt1" type="radio" name="q14" value="1"> Rows and Columns shelves</label>
+<label for="q14_opt2"><input id="q14_opt2" type="radio" name="q14" value="2"> Marks and Tooltip shelves</label>
+<label for="q14_opt3"><input id="q14_opt3" type="radio" name="q14" value="3"> Data and Analytics shelves</label>
+</div></div>
+<div class="question"><strong>15. When publishing a workbook to Tableau Server, which permission role typically allows only viewing?</strong>
+<div class="options">
+<label for="q15_opt0"><input id="q15_opt0" type="radio" name="q15" value="0"> Editor</label>
+<label for="q15_opt1"><input id="q15_opt1" type="radio" name="q15" value="1"> Viewer</label>
+<label for="q15_opt2"><input id="q15_opt2" type="radio" name="q15" value="2"> Publisher</label>
+<label for="q15_opt3"><input id="q15_opt3" type="radio" name="q15" value="3"> Owner</label>
+</div></div>
+<div class="question"><strong>16. Which Tableau component handles authentication and sessions (often called VizPortal/Application Server)?</strong>
+<div class="options">
+<label for="q16_opt0"><input id="q16_opt0" type="radio" name="q16" value="0"> VizQL Server</label>
+<label for="q16_opt1"><input id="q16_opt1" type="radio" name="q16" value="1"> Application Server</label>
+<label for="q16_opt2"><input id="q16_opt2" type="radio" name="q16" value="2"> Data Engine</label>
+<label for="q16_opt3"><input id="q16_opt3" type="radio" name="q16" value="3"> Repository</label>
+</div></div>
+<div class="question"><strong>17. Which analytic feature in Tableau automatically fits a model to predict future values?</strong>
+<div class="options">
+<label for="q17_opt0"><input id="q17_opt0" type="radio" name="q17" value="0"> Filter</label>
+<label for="q17_opt1"><input id="q17_opt1" type="radio" name="q17" value="1"> Forecasting</label>
+<label for="q17_opt2"><input id="q17_opt2" type="radio" name="q17" value="2"> Grouping</label>
+<label for="q17_opt3"><input id="q17_opt3" type="radio" name="q17" value="3"> Sorting</label>
+</div></div>
+<div class="question"><strong>18. What is a Tableau 'Story'?</strong>
+<div class="options">
+<label for="q18_opt0"><input id="q18_opt0" type="radio" name="q18" value="0"> A data source connection</label>
+<label for="q18_opt1"><input id="q18_opt1" type="radio" name="q18" value="1"> A sequence of dashboards/visualizations used to present insights</label>
+<label for="q18_opt2"><input id="q18_opt2" type="radio" name="q18" value="2"> A server process</label>
+<label for="q18_opt3"><input id="q18_opt3" type="radio" name="q18" value="3"> A file type</label>
+</div></div>
+<div class="question"><strong>19. Which statement about Tableau Public is true?</strong>
+<div class="options">
+<label for="q19_opt0"><input id="q19_opt0" type="radio" name="q19" value="0"> It is the enterprise server product</label>
+<label for="q19_opt1"><input id="q19_opt1" type="radio" name="q19" value="1"> It is free but publishes work publicly</label>
+<label for="q19_opt2"><input id="q19_opt2" type="radio" name="q19" value="2"> It cannot connect to Excel</label>
+<label for="q19_opt3"><input id="q19_opt3" type="radio" name="q19" value="3"> It provides private, secure hosting</label>
+</div></div>
+<div class="question"><strong>20. The term 'Dimensions' in Tableau refers to:</strong>
+<div class="options">
+<label for="q20_opt0"><input id="q20_opt0" type="radio" name="q20" value="0"> Numeric measures only</label>
+<label for="q20_opt1"><input id="q20_opt1" type="radio" name="q20" value="1"> Fields that typically categorize data (like Category, Region)</label>
+<label for="q20_opt2"><input id="q20_opt2" type="radio" name="q20" value="2"> Saved extracts</label>
+<label for="q20_opt3"><input id="q20_opt3" type="radio" name="q20" value="3"> Server roles</label>
+</div></div>
+<div class="question"><strong>21. Which of the following is an example use case of BI in HR?</strong>
+<div class="options">
+<label for="q21_opt0"><input id="q21_opt0" type="radio" name="q21" value="0"> Inventory optimization</label>
+<label for="q21_opt1"><input id="q21_opt1" type="radio" name="q21" value="1"> Patient analytics</label>
+<label for="q21_opt2"><input id="q21_opt2" type="radio" name="q21" value="2"> Employee turnover prediction</label>
+<label for="q21_opt3"><input id="q21_opt3" type="radio" name="q21" value="3"> Sales funnel analysis</label>
+</div></div>
+<div class="question"><strong>22. Which element would you use to add color, size and labels to marks in a worksheet?</strong>
+<div class="options">
+<label for="q22_opt0"><input id="q22_opt0" type="radio" name="q22" value="0"> Data Pane</label>
+<label for="q22_opt1"><input id="q22_opt1" type="radio" name="q22" value="1"> Marks Card</label>
+<label for="q22_opt2"><input id="q22_opt2" type="radio" name="q22" value="2"> Repository</label>
+<label for="q22_opt3"><input id="q22_opt3" type="radio" name="q22" value="3"> Application Server</label>
+</div></div>
+<div class="question"><strong>23. Which is a benefit of using extracts (.hyper) over live connections?</strong>
+<div class="options">
+<label for="q23_opt0"><input id="q23_opt0" type="radio" name="q23" value="0"> Always more up-to-date than live</label>
+<label for="q23_opt1"><input id="q23_opt1" type="radio" name="q23" value="1"> Faster performance due to in-memory processing</label>
+<label for="q23_opt2"><input id="q23_opt2" type="radio" name="q23" value="2"> Requires no refresh ever</label>
+<label for="q23_opt3"><input id="q23_opt3" type="radio" name="q23" value="3"> Removes need for Tableau Server</label>
+</div></div>
+<div class="question"><strong>24. Which Tableau product requires no local installation and is hosted in the cloud by Tableau?</strong>
+<div class="options">
+<label for="q24_opt0"><input id="q24_opt0" type="radio" name="q24" value="0"> Tableau Desktop</label>
+<label for="q24_opt1"><input id="q24_opt1" type="radio" name="q24" value="1"> Tableau Server</label>
+<label for="q24_opt2"><input id="q24_opt2" type="radio" name="q24" value="2"> Tableau Online</label>
+<label for="q24_opt3"><input id="q24_opt3" type="radio" name="q24" value="3"> Tableau Public</label>
+</div></div>
+<div class="question"><strong>25. What does VizQL stand for or represent?</strong>
+<div class="options">
+<label for="q25_opt0"><input id="q25_opt0" type="radio" name="q25" value="0"> Visualization Query Language / engine that turns actions into visual queries</label>
+<label for="q25_opt1"><input id="q25_opt1" type="radio" name="q25" value="1"> Virtualization Queue Listener</label>
+<label for="q25_opt2"><input id="q25_opt2" type="radio" name="q25" value="2"> Visual Qualitative Lab</label>
+<label for="q25_opt3"><input id="q25_opt3" type="radio" name="q25" value="3"> Visualization Quality Level</label>
+</div></div>
+<div class="question"><strong>26. Packaged workbook (.twbx) is best for sharing because:</strong>
+<div class="options">
+<label for="q26_opt0"><input id="q26_opt0" type="radio" name="q26" value="0"> It compresses the workbook without data</label>
+<label for="q26_opt1"><input id="q26_opt1" type="radio" name="q26" value="1"> It includes workbook and local data files and images</label>
+<label for="q26_opt2"><input id="q26_opt2" type="radio" name="q26" value="2"> It is the server-only format</label>
+<label for="q26_opt3"><input id="q26_opt3" type="radio" name="q26" value="3"> It is a data extract format</label>
+</div></div>
+<div class="question"><strong>27. Which is NOT a typical data source type for Tableau?</strong>
+<div class="options">
+<label for="q27_opt0"><input id="q27_opt0" type="radio" name="q27" value="0"> Excel/CSV</label>
+<label for="q27_opt1"><input id="q27_opt1" type="radio" name="q27" value="1"> SQL databases</label>
+<label for="q27_opt2"><input id="q27_opt2" type="radio" name="q27" value="2"> Cloud services/APIs</label>
+<label for="q27_opt3"><input id="q27_opt3" type="radio" name="q27" value="3"> Word processing (.docx) files</label>
+</div></div>
+<div class="question"><strong>28. What is the recommended file type to save only metadata and field definitions without the data itself?</strong>
+<div class="options">
+<label for="q28_opt0"><input id="q28_opt0" type="radio" name="q28" value="0"> .twbx</label>
+<label for="q28_opt1"><input id="q28_opt1" type="radio" name="q28" value="1"> .tds</label>
+<label for="q28_opt2"><input id="q28_opt2" type="radio" name="q28" value="2"> .hyper</label>
+<label for="q28_opt3"><input id="q28_opt3" type="radio" name="q28" value="3"> .twb</label>
+</div></div>
+<div class="question"><strong>29. Which Tableau feature would you use to let a user click on one chart and have another chart filter accordingly?</strong>
+<div class="options">
+<label for="q29_opt0"><input id="q29_opt0" type="radio" name="q29" value="0"> URL action</label>
+<label for="q29_opt1"><input id="q29_opt1" type="radio" name="q29" value="1"> Filter action</label>
+<label for="q29_opt2"><input id="q29_opt2" type="radio" name="q29" value="2"> Highlight action</label>
+<label for="q29_opt3"><input id="q29_opt3" type="radio" name="q29" value="3"> Export action</label>
+</div></div>
+<div class="question"><strong>30. If a student wants a free version for practice but does not want dashboards public, which option is safest?</strong>
+<div class="options">
+<label for="q30_opt0"><input id="q30_opt0" type="radio" name="q30" value="0"> Tableau Public</label>
+<label for="q30_opt1"><input id="q30_opt1" type="radio" name="q30" value="1"> Use Tableau Desktop with a licensed student offer (Tableau for Students)</label>
+<label for="q30_opt2"><input id="q30_opt2" type="radio" name="q30" value="2"> Publish to public without concern</label>
+<label for="q30_opt3"><input id="q30_opt3" type="radio" name="q30" value="3"> Use only CSV files</label>
+</div></div>
+
+      <div class="btns">
+        <button type="button" id="submitBtn">Submit Quiz</button>
+        <button type="button" id="resetBtn" class="secondary">Reset Answers</button>
+      </div>
+
+      <div id="resultArea"></div>
+    </form>
+    <footer>Generated: Tableau Session 1 MCQs — Timer 15 minutes. Auto-submits on timeout.</footer>
+  </div>
+
+  <script>
+const answers = [{"ans": 1, "ex": "BI stands for Business Intelligence \u2014 tools and processes that turn data into insights.", "opts": ["Business Information", "Business Intelligence", "Binary Index", "Basic Integration"]}, {"ans": 2, "ex": "Hardware manufacturing is unrelated; BI focuses on data collection, cleaning, analysis, visualization.", "opts": ["Data Collection", "Data Cleaning", "Hardware Manufacturing", "Visualization"]}, {"ans": 1, "ex": "BI provides interactive dashboards and often predictive analytics; reporting is typically static.", "opts": ["BI is static; reporting is interactive", "BI uses predictive analytics and interactivity; traditional reporting is static", "Both are identical", "Reporting uses AI while BI does not"]}, {"ans": 1, "ex": "Power BI is Microsoft's BI tool and integrates well with Excel.", "opts": ["Tableau", "Power BI", "Qlik Sense", "Looker"]}, {"ans": 2, "ex": "Tableau Public is free but any published work is publicly accessible.", "opts": ["Tableau Desktop", "Tableau Server", "Tableau Public", "Tableau Prep"]}, {"ans": 1, "ex": "VizQL Server converts user actions into queries and renders visualizations.", "opts": ["Repository", "VizQL Server", "Data Engine", "Application Server"]}, {"ans": 2, "ex": ".twbx is a packaged workbook that contains the workbook plus data and assets.", "opts": [".twb", ".tds", ".twbx", ".hyper"]}, {"ans": 3, "ex": ".hyper is the extract file format used by Tableau's Hyper engine.", "opts": [".tds", ".twb", ".twbx", ".hyper"]}, {"ans": 0, "ex": "The Data Pane displays fields organized as Dimensions and Measures.", "opts": ["Data Pane", "Marks Card", "Analytics Pane", "Status Bar"]}, {"ans": 1, "ex": "The Repository stores metadata such as users, permissions, extract schedules.", "opts": ["Store visual images", "Store metadata like users and schedules", "Perform in-memory calculations", "Render visualizations"]}, {"ans": 1, "ex": "Tableau Server hosts dashboards for internal sharing with access control.", "opts": ["Tableau Desktop", "Tableau Server", "Tableau Public", "Tableau Reader"]}, {"ans": 1, "ex": "An extract is a saved snapshot of the data (Hyper) used for faster querying.", "opts": ["A chart type", "A saved subset of the data stored locally (.hyper)", "A user role", "A dashboard layout"]}, {"ans": 1, "ex": "Tableau is known for excellent visualization capabilities and interactivity.", "opts": ["Requires heavy coding for visuals", "Best-quality visualizations and fast interactivity", "Only works with Excel", "No community support"]}, {"ans": 1, "ex": "Rows and Columns shelves control the layout of charts.", "opts": ["Filters and Pages", "Rows and Columns shelves", "Marks and Tooltip shelves", "Data and Analytics shelves"]}, {"ans": 1, "ex": "Viewer role typically allows viewing only, not editing.", "opts": ["Editor", "Viewer", "Publisher", "Owner"]}, {"ans": 1, "ex": "Application Server (VizPortal) handles authentication, sessions, and coordination.", "opts": ["VizQL Server", "Application Server", "Data Engine", "Repository"]}, {"ans": 1, "ex": "Forecasting fits models (like exponential smoothing/ARIMA variants) to predict future values.", "opts": ["Filter", "Forecasting", "Grouping", "Sorting"]}, {"ans": 1, "ex": "A Story is a sequence of sheets/dashboards presented as story points for storytelling.", "opts": ["A data source connection", "A sequence of dashboards/visualizations used to present insights", "A server process", "A file type"]}, {"ans": 1, "ex": "Tableau Public is free and any work published there is publicly visible.", "opts": ["It is the enterprise server product", "It is free but publishes work publicly", "It cannot connect to Excel", "It provides private, secure hosting"]}, {"ans": 1, "ex": "Dimensions are categorical fields used to slice the data (e.g., Category, Region).", "opts": ["Numeric measures only", "Fields that typically categorize data (like Category, Region)", "Saved extracts", "Server roles"]}, {"ans": 2, "ex": "Employee turnover prediction is a common HR BI use case.", "opts": ["Inventory optimization", "Patient analytics", "Employee turnover prediction", "Sales funnel analysis"]}, {"ans": 1, "ex": "The Marks Card controls color, size, shape, label for marks in the viz.", "opts": ["Data Pane", "Marks Card", "Repository", "Application Server"]}, {"ans": 1, "ex": "Extracts are often faster because they're optimized in-memory snapshots of data.", "opts": ["Always more up-to-date than live", "Faster performance due to in-memory processing", "Requires no refresh ever", "Removes need for Tableau Server"]}, {"ans": 2, "ex": "Tableau Online is the cloud-hosted version of Tableau Server.", "opts": ["Tableau Desktop", "Tableau Server", "Tableau Online", "Tableau Public"]}, {"ans": 0, "ex": "VizQL stands for the engine that converts user actions into queries and visualizations.", "opts": ["Visualization Query Language / engine that turns actions into visual queries", "Virtualization Queue Listener", "Visual Qualitative Lab", "Visualization Quality Level"]}, {"ans": 1, "ex": ".twbx packages workbook along with associated local data and assets for sharing.", "opts": ["It compresses the workbook without data", "It includes workbook and local data files and images", "It is the server-only format", "It is a data extract format"]}, {"ans": 3, "ex": "Tableau doesn't directly use Word (.docx) as a data source.", "opts": ["Excel/CSV", "SQL databases", "Cloud services/APIs", "Word processing (.docx) files"]}, {"ans": 1, "ex": ".tds is a Tableau Data Source file that stores metadata like field definitions.", "opts": [".twbx", ".tds", ".hyper", ".twb"]}, {"ans": 1, "ex": "A Filter action links interactivity between views so clicking in one filters another.", "opts": ["URL action", "Filter action", "Highlight action", "Export action"]}, {"ans": 1, "ex": "Tableau for Students gives a free private license; Tableau Public makes work public.", "opts": ["Tableau Public", "Use Tableau Desktop with a licensed student offer (Tableau for Students)", "Publish to public without concern", "Use only CSV files"]}];
+const totalQ = 30;
+
+const form = document.getElementById('quizForm');
+const timerEl = document.getElementById('timer');
+const submitBtn = document.getElementById('submitBtn');
+const resetBtn = document.getElementById('resetBtn');
+const resultArea = document.getElementById('resultArea');
+let duration = 15 * 60; // 15 minutes in seconds
+let timerInterval = null;
+let submitted = false;
+
+function startTimer() {
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    duration--;
+    if (duration <= 0) {
+      clearInterval(timerInterval);
+      timerEl.textContent = '00:00';
+      if (!submitted) {
+        autoSubmit();
+      }
+      return;
+    }
+    updateTimerDisplay();
+  }, 1000);
+}
+
+function updateTimerDisplay() {
+  const m = Math.floor(duration/60).toString().padStart(2,'0');
+  const s = Math.floor(duration%60).toString().padStart(2,'0');
+  timerEl.textContent = m + ':' + s;
+}
+
+function collectAnswers() {
+  const data = [];
+  for (let i=1;i<=totalQ;i++) {
+    const name = 'q'+i;
+    const radios = document.getElementsByName(name);
+    let selected = null;
+    for (const r of radios) {
+      if (r.checked) selected = parseInt(r.value);
+    }
+    data.push(selected);
+  }
+  return data;
+}
+
+function showResults(userAnswers, auto=false) {
+  submitted = true;
+  clearInterval(timerInterval);
+  let score = 0;
+  resultArea.innerHTML = '';
+  const resDiv = document.createElement('div');
+  resDiv.className = 'result';
+  const heading = document.createElement('h3');
+  heading.textContent = auto ? 'Time Up — Auto-submitted. Results:' : 'Results:';
+  resDiv.appendChild(heading);
+
+  for (let i=0;i<totalQ;i++) {
+    const qIdx = i+1;
+    const qa = document.createElement('div');
+    qa.className = 'question';
+    const qTitle = document.createElement('div');
+    qTitle.innerHTML = '<strong>Q'+qIdx+'. ' + (document.querySelectorAll('.question strong')[i].innerText) + '</strong>';
+    qa.appendChild(qTitle);
+
+    const userAns = userAnswers[i];
+    const correctAns = answers[i].ans;
+
+    // Show user's answer and correct answer
+    const uaDiv = document.createElement('div');
+    if (userAns === null) {
+      uaDiv.innerHTML = '<div class="small wrong">Your answer: <em>Not Answered</em></div>';
+    } else {
+      const userText = answers[i].opts[userAns];
+      if (userAns === correctAns) {
+        uaDiv.innerHTML = '<div class="small correct">Your answer: ' + userText + ' (Correct)</div>';
+        score++;
+      } else {
+        uaDiv.innerHTML = '<div class="small wrong">Your answer: ' + userText + ' (Wrong)</div>';
+      }
+    }
+    qa.appendChild(uaDiv);
+
+    const correctDiv = document.createElement('div');
+    correctDiv.className = (userAns === correctAns ? 'qa-correct' : 'qa-wrong');
+    correctDiv.innerHTML = '<strong>Correct answer: ' + answers[i].opts[correctAns] + '</strong><div class="answer"><em>Explanation:</em> ' + answers[i].ex + '</div>';
+    qa.appendChild(correctDiv);
+
+    resDiv.appendChild(qa);
+  }
+
+  const scoreDiv = document.createElement('div');
+  scoreDiv.innerHTML = '<h3>Score: ' + score + ' / ' + totalQ + '</h3>';
+  resDiv.insertBefore(scoreDiv, resDiv.firstChild);
+
+  resultArea.appendChild(resDiv);
+  // Scroll to results
+  resDiv.scrollIntoView({behavior:'smooth'});
+
+  // Disable inputs after submission
+  const inputs = form.querySelectorAll('input');
+  inputs.forEach(i=>i.disabled=true);
+  submitBtn.disabled = true;
+}
+
+function autoSubmit() {
+  const u = collectAnswers();
+  showResults(u, true);
+}
+
+submitBtn.addEventListener('click', ()=>{
+  if (submitted) return;
+  if (!confirm('Submit quiz now?')) return;
+  const u = collectAnswers();
+  showResults(u, false);
+});
+
+resetBtn.addEventListener('click', ()=>{
+  if (confirm('Reset all answers?')) {
+    form.reset();
+    if (submitted) {
+      alert('Quiz already submitted — refresh page to retake.');
+    }
+  }
+});
+
+window.addEventListener('load', ()=>{
+  startTimer();
+});
+</script>
+</body>
+</html>
